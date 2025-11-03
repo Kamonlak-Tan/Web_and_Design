@@ -1,0 +1,620 @@
+/* Changing font style andbackground colour */
+body {
+    font-family: 'Fuzzy Bubbles', cursive;
+    background-color: rgb(35, 35, 35);
+    height: 100%;
+}
+
+/* Specifying the type of marker: filled circle */
+menu {
+    list-style-type: disc;
+    margin: 0;
+    padding: 0;
+}
+
+/* Specifying the height */
+.header {
+    background-color: rgb(150,222,209);
+    height: 60px;
+}
+
+/* Specifying the type of marker: no marker, changing font colour and changing the cursor  */
+.sidebar li{
+    list-style: none;
+    color: rgb(35, 35, 35);
+    padding: 20px;
+    cursor: pointer;
+}
+
+/* The positioned relative to viewport is always in the same place even when scrolled */
+/* Transformation of an element, only value of the x-axis */
+/* Changing the property with given a duration */
+/* Changing background colour in gradiant form */
+#menu {
+    height: 100%;
+    position: fixed;
+    transform: translateX(-250px);
+    transition: transform 250ms ease-in-out;
+    background: linear-gradient(180deg, rgb(150,222,209) 0%, #5b75f8 100%);
+}
+
+/* No margin and padding */
+.sidebar{
+    margin:0;
+    padding:0;
+}
+
+.sidebar li span{
+    display: block;
+    font-size: 0.7rem;
+    color: rgba(255, 255, 255, 0.50);
+}
+
+.sidebar li a{
+    color: rgb(35, 35, 35);
+    cursor: pointer;
+    text-decoration: none;
+}
+
+/* Making the menu responsive */
+input[type="checkbox"]:checked ~ #menu {
+    transform: translateX(0);
+}
+
+input[type=checkbox] {
+    transition: all 0.3s;
+    box-sizing: border-box;
+    display: none;
+}
+
+/* Box-sizing: border-box includes padding and border in the width and height */
+/* The positioned relative to the nearest positioned ancestor */
+.theX {
+    transition: all 0.3s;
+    box-sizing: border-box;
+    cursor: pointer;
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    top: 22px;
+    height: 22px;
+    width: 22px;
+    float: left;
+    margin-left: 0.5cm;
+}
+
+.spin {
+    transition: all 0.3s;
+    box-sizing: border-box;
+    position: absolute;
+    height: 3px;
+    width: 100%;
+    background-color: rgb(35, 35, 35);
+}
+
+.horizontal {
+    transition: all 0.3s;
+    box-sizing: border-box;
+    position: relative;
+    float: left;
+    margin-top: 3px;
+}
+
+.top {
+    position: relative;
+    transition: all 0.3s;
+    box-sizing: border-box;
+    float: left;
+}
+
+.bottom {
+    transition: all 0.3s;
+    box-sizing: border-box;
+    position: relative;
+    float: left;
+    margin-top: 3px;
+}
+
+/* Making the middle line of the hamburger menu disapear */
+input[type=checkbox]:checked ~ .theX > .horizontal {
+    transition: all 0.3s;
+    box-sizing: border-box;
+    opacity: 0;
+}
+
+/* Making the top line of the hamburger menu rotate right */
+input[type=checkbox]:checked ~ .theX > .top {
+    transition: all 0.3s;
+    box-sizing: border-box;
+    transform: rotate(135deg);
+    margin-top: 8px;
+}
+
+/* Making the top line of the hamburger menu rotate left */
+input[type=checkbox]:checked ~ .theX > .bottom {
+    transition: all 0.3s;
+    box-sizing: border-box;
+    transform: rotate(-135deg);
+    margin-top: -9px;
+}
+
+/* Changing font style, font colour and adding the padding */
+header {
+    background-color: rgb(150,222,209);
+    padding: 0.5rem;
+    color: rgb(35, 35, 35);
+    font-family: 'Fuzzy Bubbles', cursive;
+}
+  
+/* Making the text in the middle and changing font size */
+header h1 {
+    background-color: rgb(150,222,209);
+    margin: 0.5cm;
+    color: rgb(35, 35, 35);
+    text-align: center;
+    font-size: 2rem;
+}
+
+/* Adding a border to an image */
+.pic1 {
+    width: 3cm;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: rgb(95,158,160);
+    border: 4px solid rgb(95,158,160);
+}
+
+.pic2 {
+    width: 5cm;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: rgb(95,158,160);
+    border: 4px solid rgb(95,158,160);
+}
+
+/* Subtracting margin-bottom */
+header p {
+    font-size: 0.7rem;
+    margin-bottom: -0.1cm;
+    color: rgb(255, 255, 255);
+}
+  
+/* Displaying flexbox and making it in a column */
+main {
+    display: flex;
+    flex-direction: column;
+    font-family: 'Fuzzy Bubbles', cursive;
+    color: rgb(255, 255, 255);
+}
+
+/* Making the edge of the border curves */
+main h1 , h2 {
+    font-size: 1rem;
+    color: rgb(35, 35, 35);
+    background-color: rgb(153,230,179);
+    border-radius: 100px;
+    padding-left: 1cm;
+    margin-top: 0.5cm;
+}
+
+/* Specifying the maximum width of images, making the height correspond to the width and moving the images to the left */
+.pic4 , .pic5 , .pic7 , .pic8 , .pic9 , .pic10 {
+    max-width: 2.5cm;
+    height: auto;
+    float: left;
+    margin-left: -0.5cm;
+    margin-right: 0.5cm;
+    margin-bottom: 0.2cm;
+}
+
+main p {
+    font-size: 0.7rem;
+    background-color: rgb(35, 35, 35);
+    color: rgb(255, 255, 255);
+}
+
+/* Adding a image caption below the image */
+figcaption {
+    font-size: 0.7rem;
+    text-align: center;
+    background-color: rgb(95,158,160);
+}
+
+/* Specifying the type of marker: no marker and controling the content if it's too big to fit in the area */
+main ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+main li {
+    float: left;
+}
+
+main li a {
+    color:aquamarine;
+    font-size: 0.8rem;
+}
+
+/* Specifying the type of marker: filled circle */
+.e1 , .e2 , .e3 {
+    list-style-type: disc;
+    font-size: 0.7rem;
+    margin: 5px;
+    margin-left: 1cm;
+}
+
+main h4 {
+    display: block;
+    font-size: 1rem;
+    color: rgb(35, 35, 35);
+    background-color: rgb(153,230,179);
+    border-radius: 100px;
+    padding-left: 0.5cm;
+    margin-block-start: 0.67em;
+    margin-block-end: 0.67em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+}
+
+main h5 {
+    display: block;
+    font-size: 1rem;
+    color: rgb(35, 35, 35);
+    background-color: rgb(153,230,179);
+    border-radius: 100px;
+    padding-left: 0.5cm;
+    margin-top: 3cm;
+}
+
+main h6 {
+    display: block;
+    font-size: 1rem;
+    color: rgb(35, 35, 35);
+    background-color: rgb(153,230,179);
+    border-radius: 100px;
+    padding-left: 0.5cm;
+    margin-top: 4.5cm;
+}
+
+.pic11 , .pic13 {
+    width: 3.5cm;
+    height: auto;
+    float: left;
+    margin-left: -1cm;
+    padding-right: 0.5cm;
+}
+
+.pic12 {
+    width: 3.3cm;
+    height: auto;
+    float: right;
+    margin-left: 1cm;
+}
+
+p1 {
+    font-size: 0.7rem;
+    margin-top: 1cm;
+}
+
+p1:hover {
+    color: greenyellow;
+}
+
+p2 {
+    font-size: 0.7rem;
+    margin-top: 1cm;
+}
+
+/* Moving the mouse over the element will change how it looks */
+p2:hover {
+    color: rgb(255, 0, 0);
+}
+
+form {
+    font-size: 0.7rem;
+    margin-top: 0.5cm;
+}
+
+/* Box-sizing: border-box includes padding and border in the width and height and the size of the box is fixed */
+textarea {
+    width: 100%;
+    height: 150px;
+    padding: 12px 20px;
+    box-sizing: border-box;
+    border: 2px solid rgb(255, 255, 255);
+    border-radius: 4px;
+    background-color: rgb(255, 255, 255);
+    font-size: 0.7rem;
+    resize: none;
+}
+
+main p3 {
+    font-size: 0.7rem;
+    background-color: red;
+    color: green;
+}
+
+main h3 {
+    display: block;
+    font-size: 1rem;
+    color: rgb(35, 35, 35);
+    background-color: rgb(153,230,179);
+    border-radius: 100px;
+    padding-left: 1cm;
+    margin-top: 1cm;
+}
+
+.pic6 {
+    width: 5cm;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+main p4 {
+    font-size: 0.7rem;
+}
+
+.icon {
+    width: 5cm;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+main p5 , p6 , p7 , p8 , p9 {
+    font-size: 0.7rem;
+}
+
+.opt {
+    width: 6cm;
+    display: block;
+    margin-left: -0.5cm;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+}
+
+.debug , .debugg {
+    max-width: 5cm;
+}
+
+.chrome_edge {
+    width: 5cm;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.wave1 {
+    max-width: 6cm;
+    float: center;
+    margin-left: -5%;
+}
+
+div footer {
+    margin-top: 1cm;
+}
+
+footer {
+    color: rgb(35, 35, 35);
+    background-color: rgb(150,222,209);
+    font-family: 'Fuzzy Bubbles', cursive;
+    text-align: center;
+}
+
+footer ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+  
+footer li {
+    display: inline-block;
+}
+  
+/* Removing the underline from the link */
+footer li a {
+    display: block;
+    padding: 10px 10px;
+    text-decoration: none;
+    color: rgb(35, 35, 35);
+    font-size: 0.7rem;
+    transition: 0.4s ease background;
+    border-radius: 2px;
+}
+
+footer li a:hover {
+    background-color: rgb(178,255,255);
+}
+
+footer p {
+    font-size: 0.6rem;
+}
+
+#wrapper {
+    width: 90%;
+    background-color: rgb(35,35,35);
+    margin: 0 auto;
+}
+
+/* If the screen size is 900px or larger then the properties below will be applied */
+@media screen and (min-width: 768px) {
+    header h1 {
+        font-size: 3.5rem;
+    }
+
+    header p {
+        font-size: 1rem;
+    }
+
+    main h1 , h2 {
+        font-size: 2rem;
+        background-color: rgb(153,230,179);
+    }
+
+    .pic1 {
+        width: 7cm;
+    }
+
+    .pic2 {
+        width: 90%;
+    }
+
+    .pic4 , .pic5 , .pic7 , .pic8 , .pic9 , .pic10 {
+        max-width: 150px;
+    }
+
+    body {
+        display: flex;
+    }
+
+    main p {
+        font-size: 1rem;
+        margin-top: 1cm;
+        padding: 0.5cm;
+    }
+
+    figcaption {
+        font-size: 0.9rem;
+    }
+
+    main li a {
+        font-size: 1.1rem;
+    }
+
+    .e1 , .e2 , .e3 {
+        list-style-type: disc;
+        font-size: 1rem;
+        margin: 5px;
+        margin-left: 1cm;
+    }
+
+    main h4 {
+        font-size: 1.5rem;
+    }
+
+    main h5 {
+        font-size: 1.5rem;
+        margin-top: 5cm;
+    }
+
+    main h6 {
+        font-size: 1.5rem;
+        margin-top: 6cm;
+    }
+
+    .pic11 {
+        width: 5cm;
+    }
+
+    .pic12 , .pic13 {
+        width: 5cm;
+        margin-top: -0.5cm;
+    }
+
+    main p1 , p2 {
+        font-size: 1rem;
+        margin: 2cm;
+        padding: 0.5cm;
+    }
+
+    form {
+        font-size: 1rem;
+    }
+    
+    .pic6 {
+        width: 18cm;
+    }
+
+    main p4 {
+        font-size: 1rem;
+    }
+
+    .icon {
+        width: 18cm;
+    }
+
+    main p3 {
+        font-size: 1rem;
+        margin-bottom: 1cm;
+        margin-right: 2cm;
+        margin-left: 1cm;
+        float: left;
+    }
+
+    main h3 {
+        font-size: 2rem;
+        background-color: rgb(153,230,179);
+    }
+
+    .opt {
+        width: 9cm;
+        margin-left: 0.5cm;
+        float: right;
+    }
+
+    .debug {
+        max-width: 7cm;
+        margin-left: 0.1cm;
+        margin-right: 0.5cm;
+        float: left;
+    }
+
+    .debugg {
+        max-width: 14cm;
+        margin-left: 40%;
+        margin-top: -50%;
+    }
+
+    main p6 {
+        font-size: 1rem;
+        margin-top: 20%;
+    }
+
+    main p7 {
+        font-size: 1rem;
+        margin-left: 9.3cm;
+    }
+
+    main p8 {
+        font-size: 1rem;
+    }
+
+    main p9 {
+        font-size: 1rem;
+        margin-top: -1cm;
+        margin-left: 41%;
+    }
+
+    .chrome_edge {
+        width: 20cm;
+    }
+
+    .wave1 {
+        max-width: 12cm;
+        margin-left: 0.1cm;
+        margin-right: 0.5cm;
+        float: left;
+    }
+
+    footer li a {
+        display: block;
+        padding: 10px 10px;
+        text-decoration: none;
+        color: rgb(35, 35, 35);
+        font-size: 1rem;
+        transition: 0.4s ease background;
+        border-radius: 2px;
+    }
+    
+    footer p {
+        font-size: 0.9rem;
+    }
+}

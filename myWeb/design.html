@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="author" content="Kamonlak Tan">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All About Me </title>
+    <link rel="stylesheet" href="menu.css">
+    <!-- Importing google font from google -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Caveat&family=Fuzzy+Bubbles:wght@700&family=Shadows+Into+Light&display=swap');
+    </style>
+</head>
+
+<body>
+    <div id="wrapper">
+        <header>
+            <h1>Design</h1>
+
+            <!-- Linking back to the index page -->
+            <p><b><a href="index.html" target="index.html">Back?</a></b></p>
+        </header>
+
+<main>
+    <div>
+        <h3>Introduction</h3>
+
+        <p>I am aiming for a cheerful website as I am creating a Personal Portfolio website. Blue and pink are my favourite
+            and cheerful colour, therefore I have to decide between those two. Since pink is similar to red, it is not suitable
+            for people with colour blindness. Thus, I use blue as part of my website. And I use black background colour with
+            white text as both colours contrast each other and they are easy to read.</p>
+    </div>
+
+
+    <div>
+        <h3>Site Map</h3>
+
+        <!-- Adding image and making it on the right while wordings are on the left -->
+        <figure>
+            <div style="text-align: left">
+                <img src="pic6.jpg" class="pic6" alt="pic6">
+            </div>
+        </figure>
+
+        <p>On the first page of my website, you can access all the pages, either in the menu on the top left or the footer at
+            the bottom. Furthermore, on every page there would be a “Back?” icon, allowing you to go back to the first page
+            whenever you want.</p>
+    </div>
+
+
+    <div>
+        <h3>Design Mock-up</h3>
+
+        <!-- Styling how the spacing of the 4 images going to look like -->
+        <style>
+            * { box-sizing: border-box; }
+            .row { display: flex; }
+            .column { flex: 25%;
+                padding: 5px; }
+        </style>
+
+        <!-- Making 4 images align in a row and adding caption below each image -->
+        <div class="row">
+            <div class="column">
+                <img src="mb1.jpg" alt="IndexPage" style="width:100%">
+                <figcaption>Figure 1.1</figcaption>
+            </div>
+        
+            <div class="column">
+                <img src="mb2.jpg" alt="DegreePage" style="width:100%">
+                <figcaption>Figure 1.2</figcaption>
+            </div>
+
+            <div class="column">
+                <img src="mb3.jpg" alt="QuizPage" style="width:100%">
+                <figcaption>Figure 1.3</figcaption>
+            </div>
+
+            <div class="column">
+                <img src="mb4.jpg" alt="ContactPage" style="width:100%">
+                <figcaption>Figure 1.4</figcaption>
+            </div>
+        </div>
+
+        <p>The 4 figures above show mobile design of the website.</p>
+
+        <p>Figure 1.1 shows the Index Page which includes a menu on the header and footer, a topic sentence, paragraphs, a
+            photo and a copyright at the bottom.</p>
+
+        <p>Figure 1.2 is my Degree Page which contains a header with a “Back?” icon, “Degree Programme” as the main header,
+            sub-headers are all the modules that I am taking, pictures related to the modules and module overviews.</p>
+
+        <p>Quiz Page is in Figure 1.3, and it has a similar header as Figure 2. This page consists of 3 multiple-choice questions
+            about me. Hovering over the choices, you would see the text turning green, suggesting that it is the correct answer.
+            But if it is red, then it is wrong.</p>
+
+        <p>And Figure 1.4 is the Contact page. Which contains my contact information and also asks for user detail like your
+            First Name, Last Name, email, a box for the text that you want to tell me and a button “Send”.</p>
+        
+
+        <!-- Styling how the spacing of the 3 images going to look like -->
+        <style>
+            * { box-sizing: border-box; }
+            .row { display: flex; }
+            .column { flex: 33.3%;
+                padding: 5px; }
+        </style>
+
+        <!-- Making 3 images align in a row and adding caption below each image -->
+        <div class="row">
+            <div class="column">
+                <img src="dt1.jpg" alt="IndexPage" style="width:100%">
+                <figcaption>Figure 2.1</figcaption>
+            </div>
+
+            <div class="column">
+                <img src="dt2.jpg" alt="DegreePage" style="width:100%">
+                <figcaption>Figure 2.2</figcaption>
+            </div>
+
+            <div class="column">
+                <img src="dt3.jpg" alt="QuizPage" style="width:100%">
+                <figcaption>Figure 2.3</figcaption>
+            </div>
+        </div>
+
+        <p>Figure 2.1, Figure 2.2 and Figure 2.3 are desktop design of my website. They have similar design as the mobile 
+        design. Just that the pictures and texts will be larger compared to mobile design to ensure that it is readable when
+        being read from laptop.</p>
+
+        <p>The rest of the pages are similar to those mentioned earlier.</p>
+
+        <p>When it comes to a responsive design website, the breakpoint is where content and layout will adapt in a certain way to
+            give users the best experience. Common breakpoint sizes for mobile are 320px to 480px, 481px to 768px for tablet and for laptop, 769px to 1024px.
+            In this case, I am using @media screen and (min-width: 768px), meaning if the screen size is 768px or larger then that
+            specific css properties will be applied.</p>
+    </div>
+
+    <div>
+        <h3>Menu System</h3>
+
+        <!-- Adding image and making it on the left while wordings are on the right -->
+        <figure>
+            <div style="text-align: right">
+                <img src="icon.jpg" class="icon" alt="icon">
+            </div>
+        </figure>
+
+        <p>I consider the “Off Canvas” for my header. Where I added the hamburger menu, which will transform into an “X”
+            referring to close. After the menu is shown, I have made a transition from pink to purple in the background of
+            the menu.</p>
+
+        <p>At the footer is another menu, and I use “Do Nothing Approach”. When you hover over each element, the background
+            will change from pink to black.</p>
+    </div>
+</main>
+</body>
+
+<footer>
+    <div>
+
+        <!-- Links to other pages -->
+        <ul>
+            <li><a href="contact.html">Contact</a></li>
+                <li><a href="accessibility.html">Accessibility</a></li>
+                <li><a href="legal.html">Legal and Security</a></li>
+                <li><a href="design.html">Design</a></li>
+                <li><a href="testing.html">Testing</a></li>
+        </ul>
+    </div>
+
+    <!-- Copyright -->
+    <p>&copy; Kamonlak Tan, 2022</p>
+</footer>
+    </div>
+
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Kamonlak Tan">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FACE</title>
+    <link rel="stylesheet" href="face.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@300&display=swap');
+    </style>
+  </head>
+
+  <body>
+    <div id="wrapper">
+      <div>
+        <canvas id="myCanvas" width="500" height="500"></canvas>
+        <p id="buttons" >
+            <button id="neutral">Neutral</button>
+            <button id="anger">Anger</button>
+            <button id="sadness">Sadness</button>
+        </p>
+        <script src="faces.js"></script>
+      </div>
+
+    <div>
+      <main>
+        <h>THE 3 FACES</h>
+    
+          <p>The canvas displays a drawing of a cartoon human-like face. I constructed each feature, face, left eye, right eye, left eyebrow, right 
+            eyebrow, nose, and mouth, using basic drawing commands such as lines, curves and shapes at positions on the canvas using the canvas drawing 
+            commands like moveTo, lineTo, arc, and rect.</p>
+    
+          <p>The 3 buttons labeling, Neutral, Anger, and Sadness, at the bottom of the canvas helps to set the face to different expressions. Meaning some
+            features need to change to correspond with the name of that expressions. In this case, my neutral face changes from tan to red when it is
+            angry, the eyes and brows shape also change to a fiercer look, and the mouth becomes upside down, demonstrating that it is angry. While the skin
+            tone on the sad face turned back, but the mouth still looks the same but smaller. The eyes are tearing up and tear dropping.</p>
+
+          <p>When users click on the canvas, two other effects will appear on the face, for instance, when you click on the neutral face, the right eyebrow
+            would raise up. The mouth on angry face will change colour when you click on the canvas. If you click the neutral or angry face again the eyebrow
+            or mouth would go back to its original position.</p>
+    
+          <p>This program works with both mobile and laptop devices.</p>
+      </main>
+    </div>
+
+    </div>
+  </body>
+</html>

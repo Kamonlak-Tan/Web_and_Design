@@ -1,0 +1,44 @@
+body {
+    font-family: 'Roboto Mono', monospace;
+}
+
+canvas {
+    border: 1px solid grey;
+    display: flex;
+    width: auto;
+}
+
+button {
+    font-family: 'Roboto Mono', monospace;
+    font-size: 0.9rem;
+}
+
+main {
+    font-family: 'Roboto Mono', monospace;
+    margin-left: 3.5cm;  
+    margin-right: 1cm;  
+}
+
+h {
+    font-family: 'Roboto Mono', monospace;
+    font-size: 2.4rem;
+}
+
+@media screen and (max-width: 1024px) {
+    main {
+        font-family: 'Roboto Mono', monospace;
+        margin-left: 0.5cm;  
+        margin-right: 1cm;  
+    }
+    
+    h {
+        font-family: 'Roboto Mono', monospace;
+        font-size: 2.4rem;
+    }
+
+    #wrapper{
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+    }
+}

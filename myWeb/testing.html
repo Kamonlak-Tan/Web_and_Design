@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="author" content="Kamonlak Tan">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>All About Me </title>
+    <link rel="stylesheet" href="menu.css">
+    <!-- Importing google font from google -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Caveat&family=Fuzzy+Bubbles:wght@700&family=Shadows+Into+Light&display=swap');
+    </style>
+</head>
+
+<body>
+    <div id="wrapper">
+        <header>
+            <h1>Testing</h1>
+
+            <!-- Linking back to the index page -->
+            <p><b><a href="index.html" target="index.html">Back?</a></b></p>
+        </header>
+
+<main>
+    <div>
+        <h3>Optimisation</h3>
+
+        <!-- Adding image and making it on the right while wordings are on the left -->
+        <figure>
+            <div style="text-align: right">
+                <img src="opt.png" class="opt" alt="opt">
+            </div>
+        </figure>
+
+        <p>This area talks about runtime performance which is how the page performs when it is running and loading. The colours
+            in the CPU chart correspond to the colours in the Summary. Where blue, yellow, purple, green, grey and white
+            represents Loading, Scripting, Rendering, Painting, System and Idle respectively. The total time taken from the range
+            0 to 59.94 seconds is 59938ms. Website loading time should usually take less than 2 seconds and for my website it
+            took 121ms. </p>
+    </div>
+
+
+    <div>
+        <h3>Debugging</h3>
+
+        <p>To make use of the html validator, right-click and choose “Inspect” on the web page to open a tab on the right side.</p>
+        
+        <!-- Styling how the spacing of the 3 images going to look like -->    
+        <style>
+            * { box-sizing: border-box; }
+            .row { display: flex; }
+            .column { flex: 50%;
+                padding: 5px; }
+        </style>
+
+        <!-- Making 3 images align in a row and adding caption below each image -->
+        <div class="row">
+            <div class="column">
+                <img src="validation2.png" alt="validation2" style="width:100%">
+                <figcaption>Figure 1.1</figcaption>
+            </div>
+        
+            <div class="column">
+                <img src="validation1.png" alt="validation1" style="width:100%">
+                <figcaption>Figure 1.2</figcaption>
+            </div>
+
+            <div class="column">
+                <img src="validation3.png" alt="validation3" style="width:100%">
+                <figcaption>Figure 1.3</figcaption>
+            </div>
+        </div>
+
+        <p>It helps me get my navigation menu right. Going through each line and pressing a particular line will display where
+            is it on the website, Figure 1.1 is showing what it looks like. At the bottom is where it shows orange, yellow, green
+            and blue representing margin, border, padding and content respectively, this area is called "Computed".</p>
+
+        <p>Figure 1.2 is similar but the bottom part is showing “Styles” where my css is displayed. It would suggest that I
+            should add some particular lines or I could delete unnecessary lines. </p>
+
+        <p>I can also see how the “Flex” looks like by using “Inspect”, Figure 1.3 is demonstrating it. This is a lot simple
+            compared to changing the code on css saving it and refreshing the website.</p>
+
+    </div>
+        
+
+    <div>
+        <h3>Browser testing</h3>
+
+        <p>I test my website on 2 different browsers, Google Chrome and Microsoft Edge, and both looked the same since the css
+            features are supported in both browsers. The image below shows how similar they are, on the left is Google Chrome
+            and Microsoft Edge is on the right.</p>
+
+        <!-- Adding image -->
+        <figure>
+            <img src="chrome_edge.png" class="chrome_edge" alt="chrome_edge">
+        </figure>
+
+        <p>There is a “Toggle device emulation” tool in "Inspect" where you can check how devices such as mobile, tablet and
+        laptop will turn out.</p>
+
+        <!-- Adding image and caption -->
+        <figure>
+            <img src="debug.png" class="debug" alt="debug">
+        </figure>
+
+        <p>This is an example of mobile.</p>
+
+        <!-- Adding image and caption -->
+        <figure>
+            <img src="debugg.png" class="debugg" alt="debugg">
+        </figure>
+
+        <p9>This is an example of laptop.</p9>
+    </div>
+
+
+
+
+    <div>
+        <h3>Accessibility</h3>
+
+        <p>This section is about accessibility testing by using WAVE-Web Accessibility Evaluation Tools. Not only will WAVE be
+            able to identify accessibility to disabled people and Web Content Accessibility Guideline (WCAG) errors, but also
+            ease people's evaluation of web content.</p>
+
+        <!-- Styling how the spacing of the 3 images going to look like -->    
+        <style>
+            * { box-sizing: border-box; }
+            .row { display: flex; }
+            .column { flex: 50%;
+                padding: 5px; }
+        </style>
+
+        <!-- Making 2 images align in a row and adding caption below each image -->
+        <div class="row">
+            <div class="column">
+                <img src="wave2.png" alt="wave2" style="width:100%">
+                <figcaption>Figure 2.1</figcaption>
+            </div>
+        
+            <div class="column">
+                <img src="wave1.png" alt="wave1" style="width:100%">
+                <figcaption>Figure 2.2</figcaption>
+            </div>
+        </div>
+
+            <p>Figure 2.1 is the first draft of my website which have a pink background and white text. When WAVE is activated,
+                on “Details tool” shows 10 contrast errors because there is not much contrast between the text and background.
+                And it is not suitable for people with colour blindness. Therefore, I change to a blue background and black text.</p>
+
+            <p>After changing the headers to the blue background and black text, I forgot to change the caption for my picture
+                in Figure 2.2 so I have the same problem. The “Reference tool” helps to explain the meaning of my errors, how will
+                it affect the readers and how to fix my errors. At the bottom, there is a “</> Code” button, which will show the
+                coding and the location of the error.</p>
+    </div>
+</main>    
+</body>
+
+<footer>
+    <div>
+
+        <!-- Links to other pages -->
+        <ul>
+            <li><a href="contact.html">Contact</a></li>
+                <li><a href="accessibility.html">Accessibility</a></li>
+                <li><a href="legal.html">Legal and Security</a></li>
+                <li><a href="design.html">Design</a></li>
+                <li><a href="testing.html">Testing</a></li>
+        </ul>
+    </div>
+
+    <!-- Copyright -->
+    <p>&copy; Kamonlak Tan, 2022</p>
+</footer>
+    </div>
+
+</html>
